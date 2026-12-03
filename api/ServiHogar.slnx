@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ServiHogar.Api/ServiHogar.Api.csproj" />
+    <Project Path="src/ServiHogar.Application/ServiHogar.Application.csproj" />
+    <Project Path="src/ServiHogar.Domain/ServiHogar.Domain.csproj" />
+    <Project Path="src/ServiHogar.Infrastructure/ServiHogar.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ServiHogar.Tests/ServiHogar.Tests.csproj" />
+  </Folder>
+</Solution>

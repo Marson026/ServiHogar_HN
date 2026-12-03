@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo ServiHogar HN (vector): casa con llave, rayo, copo de nieve y check de verificado. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Fondo redondeado -->
+    <path
+        android:fillColor="#3797DB"
+        android:strokeColor="#005691"
+        android:strokeWidth="4"
+        android:pathData="M28,2 H92 A26,26 0 0 1 118,28 V92 A26,26 0 0 1 92,118 H28 A26,26 0 0 1 2,92 V28 A26,26 0 0 1 28,2 Z" />
+
+    <!-- Casa -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.18"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:pathData="M32,54 V92 H88 V54" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M22,58 L60,26 L98,58" />
+
+    <!-- Llave inglesa -->
+    <path
+        android:strokeColor="#005691"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M45,86 L55,68" />
+    <path
+        android:fillColor="#005691"
+        android:pathData="M53,61 A6,6 0 1 0 60,68 L56,67 L55,63 Z" />
+
+    <!-- Rayo -->
+    <path
+        android:fillColor="#F39C12"
+        android:pathData="M64,60 L58,73 H64 L60,86 L70,70 H64 L68,60 Z" />
+
+    <!-- Copo de nieve (aire acondicionado) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M78,66 V82 M71,70 L85,78 M71,78 L85,70" />
+
+    <!-- Check de verificado -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M81,28 A11,11 0 1 0 103,28 A11,11 0 1 0 81,28 Z" />
+    <path
+        android:strokeColor="#005691"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M87,28 L91,32 L98,24" />
+</vector>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Paleta ServiHogar HN (modo CLARO). El modo oscuro esta en values-night/colors.xml con los mismos nombres:
+  las pantallas solo usan estos nombres y Android elige el valor segun el modo del telefono.
+-->
+<resources>
+    <!-- Marca -->
+    <color name="marca">#005691</color>            <!-- azul confianza -->
+    <color name="marca_clara">#3797DB</color>      <!-- azul fresco -->
+    <color name="marca_fondo">#E6F1FB</color>      <!-- azul muy claro (chips, iconos) -->
+    <color name="sobre_marca">#FFFFFF</color>
+    <color name="accion">#F39C12</color>           <!-- naranja: solo para la accion principal -->
+    <color name="sobre_accion">#FFFFFF</color>
+
+    <!-- Superficies y texto -->
+    <color name="fondo">#F5F8FC</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="superficie_alt">#EEF3F9</color>
+    <color name="borde">#DCE4EE</color>
+    <color name="texto">#16324F</color>
+    <color name="texto_sec">#5F6F82</color>
+    <color name="barra">#005691</color>            <!-- encabezado de pantallas -->
+    <color name="sobre_barra">#FFFFFF</color>
+
+    <!-- Estados -->
+    <color name="exito">#1E8E4E</color>
+    <color name="exito_fondo">#E5F5EC</color>
+    <color name="alerta">#B9770E</color>
+    <color name="alerta_fondo">#FEF3E0</color>
+    <color name="error">#D93B2B</color>
+    <color name="error_fondo">#FDECEA</color>
+
+    <!-- Fijos (no cambian con el modo) -->
+    <color name="blanco">#FFFFFF</color>
+    <color name="negro_foto">#000000</color>
+
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Foto en pantalla completa: fondo negro en ambos modos para ver bien la imagen. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/negro_foto">
+
+    <ProgressBar
+        android:id="@+id/progreso"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:indeterminateTint="@color/blanco" />
+
+    <ImageView
+        android:id="@+id/ivFullScreen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="Foto en pantalla completa"
+        android:scaleType="fitCenter" />
+
+    <ImageButton
+        android:id="@+id/btnCerrarFoto"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="12dp"
+        android:background="@drawable/fondo_boton_cerrar_foto"
+        android:contentDescription="Cerrar"
+        android:padding="12dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_cerrar"
+        app:tint="@color/blanco" />
+</FrameLayout>

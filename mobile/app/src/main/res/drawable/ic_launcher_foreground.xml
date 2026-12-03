@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Icono de la app (capa frontal del icono adaptativo). Es el logo SIN el cuadro de fondo,
+  reducido al area segura (66dp centrales) para que no se recorte en ningun telefono.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18"
+        android:scaleX="0.6"
+        android:scaleY="0.6">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.18"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="6"
+            android:strokeLineJoin="round"
+            android:pathData="M32,54 V92 H88 V54" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="8"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M22,58 L60,26 L98,58" />
+        <path
+            android:strokeColor="#005691"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:pathData="M45,86 L55,68" />
+        <path
+            android:fillColor="#005691"
+            android:pathData="M53,61 A6,6 0 1 0 60,68 L56,67 L55,63 Z" />
+        <path
+            android:fillColor="#F39C12"
+            android:pathData="M64,60 L58,73 H64 L60,86 L70,70 H64 L68,60 Z" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.4"
+            android:strokeLineCap="round"
+            android:pathData="M78,66 V82 M71,70 L85,78 M71,78 L85,70" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M81,28 A11,11 0 1 0 103,28 A11,11 0 1 0 81,28 Z" />
+        <path
+            android:strokeColor="#005691"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M87,28 L91,32 L98,24" />
+    </group>
+</vector>

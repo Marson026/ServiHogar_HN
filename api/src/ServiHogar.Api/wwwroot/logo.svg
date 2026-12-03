@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logo ServiHogar HN">
+  <path d="M28,2 H92 A26,26 0 0 1 118,28 V92 A26,26 0 0 1 92,118 H28 A26,26 0 0 1 2,92 V28 A26,26 0 0 1 28,2 Z" fill="#3797DB" stroke="#005691" stroke-width="4"/>
+  <path d="M32,54 V92 H88 V54" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M22,58 L60,26 L98,58" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M45,86 L55,68" stroke="#005691" stroke-width="5" stroke-linecap="round"/>
+  <path d="M53,61 A6,6 0 1 0 60,68 L56,67 L55,63 Z" fill="#005691"/>
+  <path d="M64,60 L58,73 H64 L60,86 L70,70 H64 L68,60 Z" fill="#F39C12"/>
+  <path d="M78,66 V82 M71,70 L85,78 M71,78 L85,70" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="92" cy="28" r="11" fill="#FFFFFF"/>
+  <path d="M87,28 L91,32 L98,24" fill="none" stroke="#005691" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

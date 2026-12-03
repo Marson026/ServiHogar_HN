@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Política de privacidad · ServiHogar HN</title>
+  <meta name="description" content="Qué datos usa ServiHogar HN, para qué, quién los ve y cómo puedes eliminarlos.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="barra">
+  <div class="contenedor">
+    <img src="logo.svg" alt="">
+    <div>
+      <h1>Política de privacidad</h1>
+      <p>ServiHogar HN · Reparaciones confiables en Honduras</p>
+    </div>
+  </div>
+</header>
+
+<main class="contenedor">
+
+  <section class="tarjeta" aria-labelledby="t-resumen">
+    <h2 id="t-resumen">En pocas palabras</h2>
+    <p class="nota">Vigente desde el 1 de diciembre de 2026.</p>
+    <div class="resumen">
+      <div><strong>Solo lo necesario</strong><span>Pedimos los datos que hacen falta para conectar clientes con técnicos.</span></div>
+      <div><strong>No vendemos tus datos</strong><span>Ni los usamos para publicidad.</span></div>
+      <div><strong>Tú decides</strong><span>Editas tu perfil cuando quieras y puedes eliminar tu cuenta en cualquier momento.</span></div>
+      <div><strong>Protegidos</strong><span>Conexión cifrada, contraseñas con bcrypt y fotos privadas.</span></div>
+    </div>
+    <ul class="indice" aria-label="Contenido">
+      <li><a href="#responsable">Responsable</a></li>
+      <li><a href="#datos">Datos que usamos</a></li>
+      <li><a href="#visibilidad">Quién ve qué</a></li>
+      <li><a href="#permisos">Permisos</a></li>
+      <li><a href="#proveedores">Proveedores</a></li>
+      <li><a href="#seguridad">Seguridad</a></li>
+      <li><a href="#conservacion">Conservación</a></li>
+      <li><a href="#derechos">Tus derechos</a></li>
+      <li><a href="#eliminar">Eliminar tu cuenta</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </section>
+
+  <section class="tarjeta" id="responsable">
+    <h2><span class="num">1</span>Quiénes somos</h2>
+    <p>ServiHogar HN es una aplicación que conecta a personas que necesitan reparaciones en su hogar en Honduras
+       (fontanería, electricidad, aire acondicionado, carpintería y línea blanca) con técnicos independientes verificados.
+       Es un proyecto académico de la carrera de Ingeniería en Computación. El responsable del tratamiento de los datos es
+       el equipo de ServiHogar HN, al que puedes escribir a <a href="mailto:servihogar.hnl@gmail.com">servihogar.hnl@gmail.com</a>.</p>
+    <p>Esta política aplica a la aplicación Android ServiHogar HN y a sus páginas web.</p>
+  </section>
+
+  <section class="tarjeta" id="datos">
+    <h2><span class="num">2</span>Datos que usamos y para qué</h2>
+    <div class="tabla">
+      <table>
+        <thead><tr><th>Dato</th><th>Para qué lo usamos</th><th>¿Obligatorio?</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Nombre y correo electrónico</strong></td><td>Crear tu cuenta, iniciar sesión y enviarte el código de verificación y las claves temporales para recuperar tu contraseña.</td><td><span class="chip si">Sí</span></td></tr>
+          <tr><td><strong>Contraseña</strong></td><td>Iniciar sesión. Se guarda cifrada con bcrypt: nadie puede leerla, ni siquiera el administrador.</td><td><span class="chip si">Sí</span> salvo si entras con Google</td></tr>
+          <tr><td><strong>Cuenta de Google</strong> (nombre, correo e identificador)</td><td>Solo si eliges «Continuar con Google», para iniciar sesión. Nunca recibimos tu contraseña de Google.</td><td><span class="chip no">Opcional</span></td></tr>
+          <tr><td><strong>Teléfono y dirección</strong></td><td>Los escribes tú en «Mi perfil» como referencia personal.</td><td><span class="chip no">Opcional</span></td></tr>
+          <tr><td><strong>Foto de perfil o avatar</strong></td><td>Que los demás usuarios te reconozcan en ofertas y en el chat.</td><td><span class="chip no">Opcional</span></td></tr>
+          <tr><td><strong>Ubicación precisa (GPS)</strong></td><td>Clientes: ubicar el domicilio del servicio al crear una solicitud. Técnicos: mostrar las solicitudes cercanas. Solo se toma mientras usas la app, nunca en segundo plano.</td><td><span class="chip no">Opcional</span> (sin ella, los técnicos cercanos no ven tu solicitud)</td></tr>
+          <tr><td><strong>Fotos del problema y de evidencia</strong></td><td>Que el técnico pueda cotizar y que quede constancia del trabajo realizado.</td><td><span class="chip no">Opcional</span></td></tr>
+          <tr><td><strong>Solicitudes, ofertas, estados y notas del trabajo</strong></td><td>Coordinar el servicio y mostrar su seguimiento (aceptado, en camino, en proceso, finalizado).</td><td><span class="chip si">Sí</span> para usar el servicio</td></tr>
+          <tr><td><strong>Mensajes del chat</strong></td><td>Que cliente y técnico coordinen la visita.</td><td><span class="chip no">Opcional</span></td></tr>
+          <tr><td><strong>Calificaciones y reseñas</strong></td><td>Mostrar la reputación de los técnicos a otros clientes.</td><td><span class="chip no">Opcional</span></td></tr>
+          <tr><td><strong>Técnicos: foto del DNI y constancia de oficio</strong></td><td>Verificar la identidad y el oficio antes de que puedan enviar ofertas.</td><td><span class="chip si">Sí</span> para técnicos</td></tr>
+          <tr><td><strong>Técnicos: oficios y «Sobre mí»</strong></td><td>Presentarte en tu perfil público.</td><td><span class="chip no">Opcional</span></td></tr>
+          <tr><td><strong>Identificador de notificaciones del teléfono</strong></td><td>Enviarte avisos de ofertas, mensajes y cambios de estado.</td><td><span class="chip no">Opcional</span></td></tr>
+          <tr><td><strong>Registros técnicos del servidor</strong> (dirección IP, fecha y página solicitada)</td><td>Seguridad, prevención de abusos y corrección de errores.</td><td>Automático</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="aviso info">
+      <strong>Lo que NO hacemos:</strong> no vendemos ni alquilamos tus datos, no mostramos publicidad, no rastreamos tu ubicación
+      en segundo plano, no leemos tus contactos, no procesamos pagos ni guardamos tarjetas. El pago se acuerda directamente
+      entre el cliente y el técnico.
+    </div>
+  </section>
+
+  <section class="tarjeta" id="visibilidad">
+    <h2><span class="num">3</span>Quién puede ver tu información</h2>
+    <ul>
+      <li><strong>Mientras tu solicitud está pendiente</strong>, los técnicos verificados pueden ver la categoría, la descripción,
+          las fotos y la ubicación para calcular la distancia y cotizar. Los técnicos que te enviaron una oferta pueden seguir viendo esa solicitud.</li>
+      <li><strong>Al aceptar una oferta</strong>, el servicio, el chat y las evidencias se coordinan solo con el técnico que elegiste.</li>
+      <li><strong>Perfil público del técnico:</strong> nombre, foto o avatar, oficios, «Sobre mí», calificación, trabajos terminados y reseñas.
+          En las reseñas solo se muestra el nombre abreviado del cliente (por ejemplo, «Ana L.»). Nunca se muestran el correo, el teléfono ni la dirección.</li>
+      <li><strong>Teléfono y dirección del perfil:</strong> solo los ves tú.</li>
+      <li><strong>DNI y constancia de oficio:</strong> solo el administrador de ServiHogar HN.</li>
+      <li><strong>Administrador:</strong> puede ver las solicitudes y leer el chat para atender reportes y verificar el buen uso de la plataforma; no puede escribir en tu chat.</li>
+    </ul>
+  </section>
+
+  <section class="tarjeta" id="permisos">
+    <h2><span class="num">4</span>Permisos del teléfono</h2>
+    <p>La app pide cada permiso solo cuando lo necesita y puedes negarlo o quitarlo en <em>Ajustes → Aplicaciones → ServiHogar HN → Permisos</em>.</p>
+    <ul>
+      <li><strong>Ubicación:</strong> ubicar el servicio y encontrar solicitudes cercanas. Solo mientras la app está abierta.</li>
+      <li><strong>Cámara:</strong> fotografiar el problema, la evidencia, tus documentos (técnicos) o tu foto de perfil.</li>
+      <li><strong>Fotos de la galería:</strong> se usa el selector del sistema; la app solo recibe las fotos que tú eliges.</li>
+      <li><strong>Notificaciones:</strong> avisos de ofertas, mensajes y cambios en el servicio.</li>
+      <li><strong>Dictado por voz:</strong> usa el reconocimiento de voz del propio teléfono; la app no graba ni guarda audio.</li>
+    </ul>
+  </section>
+
+  <section class="tarjeta" id="proveedores">
+    <h2><span class="num">5</span>Proveedores que nos ayudan</h2>
+    <p>Compartimos los datos estrictamente necesarios con estos proveedores, que los tratan por nuestra cuenta:</p>
+    <ul>
+      <li><strong>Amazon Web Services (AWS):</strong> servidor donde funcionan la API, la base de datos y las fotos (ubicado en Estados Unidos).</li>
+      <li><strong>Google:</strong> inicio de sesión con Google y envío de correos (códigos y claves temporales) mediante Gmail.</li>
+      <li><strong>Firebase Cloud Messaging (Google):</strong> entrega de notificaciones al teléfono.</li>
+    </ul>
+    <p>Por usar estos servicios, tus datos pueden almacenarse o procesarse fuera de Honduras. No compartimos datos con nadie más,
+       salvo que una autoridad competente lo requiera conforme a la ley.</p>
+  </section>
+
+  <section class="tarjeta" id="seguridad">
+    <h2><span class="num">6</span>Cómo protegemos tus datos</h2>
+    <ul>
+      <li>Toda la comunicación entre la app y el servidor usa <strong>HTTPS</strong> (cifrado).</li>
+      <li>Las contraseñas se guardan con <strong>bcrypt</strong> y los códigos de verificación y las claves temporales se guardan como hash (no legibles) y vencen en minutos.</li>
+      <li>Las sesiones usan <strong>tokens que vencen</strong> (30 minutos) y se pueden revocar; en el teléfono se guardan <strong>cifrados</strong>.</li>
+      <li>Las fotos y documentos son <strong>privados</strong>: solo se descargan con una sesión autorizada y según los permisos de cada rol.</li>
+      <li>El servidor revisa que cada archivo subido sea realmente una imagen y limita los intentos de inicio de sesión.</li>
+    </ul>
+    <p class="nota">Ningún sistema es 100 % infalible. Si detectamos un incidente que afecte tus datos, te lo informaremos por correo.</p>
+  </section>
+
+  <section class="tarjeta" id="conservacion">
+    <h2><span class="num">7</span>Cuánto tiempo guardamos los datos</h2>
+    <ul>
+      <li>Mientras tu cuenta exista.</li>
+      <li>Al eliminarla borramos de inmediato tu nombre, correo, contraseña, teléfono, dirección, foto de perfil, documentos de verificación,
+          sesiones, teléfonos registrados para notificaciones y el vínculo con Google.</li>
+      <li>Las solicitudes ya terminadas, los mensajes y las reseñas se conservan de forma <strong>anónima</strong> («Usuario eliminado»)
+          para no alterar el historial de los demás usuarios.</li>
+      <li>Las copias de seguridad técnicas pueden conservar datos por un tiempo limitado; solo se usan para recuperar el servicio ante fallas.</li>
+    </ul>
+  </section>
+
+  <section class="tarjeta" id="derechos">
+    <h2><span class="num">8</span>Tus derechos</h2>
+    <ul>
+      <li><strong>Ver y corregir</strong> tus datos en cualquier momento desde <em>Mi perfil</em>.</li>
+      <li><strong>Eliminar</strong> tu cuenta y tus datos personales (ver la sección siguiente).</li>
+      <li><strong>Pedir una copia</strong> de tus datos o hacer cualquier consulta escribiendo a
+          <a href="mailto:servihogar.hnl@gmail.com">servihogar.hnl@gmail.com</a> desde el correo de tu cuenta.
+          Te responderemos en un plazo máximo de 15 días hábiles.</li>
+      <li><strong>Retirar permisos</strong> del teléfono cuando quieras desde los Ajustes de Android.</li>
+    </ul>
+    <p class="nota">Estos derechos se relacionan con la garantía de hábeas data reconocida en la Constitución de la República de Honduras.</p>
+  </section>
+
+  <section class="tarjeta" id="eliminar">
+    <h2><span class="num">9</span>Cómo eliminar tu cuenta</h2>
+    <ul>
+      <li><strong>Desde la app:</strong> <em>Mi perfil → Eliminar mi cuenta y mis datos</em>.</li>
+      <li><strong>Desde la web:</strong> en la <a href="eliminar-cuenta.html">página para eliminar tu cuenta</a>, con tu correo y contraseña.</li>
+    </ul>
+    <p>Si tienes un servicio en curso, primero finalízalo o cancélalo.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2><span class="num">10</span>Menores de edad</h2>
+    <p>ServiHogar HN está dirigida a personas mayores de 18 años. No recopilamos a sabiendas datos de menores; si detectamos una cuenta de un menor, la eliminaremos.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2><span class="num">11</span>Cambios a esta política</h2>
+    <p>Si cambiamos esta política, publicaremos aquí la nueva versión con su fecha. Si el cambio es importante, también te avisaremos en la app o por correo.</p>
+  </section>
+
+  <section class="tarjeta" id="contacto">
+    <h2><span class="num">12</span>Contacto</h2>
+    <p>Para cualquier pregunta sobre tus datos escribe a <a href="mailto:servihogar.hnl@gmail.com">servihogar.hnl@gmail.com</a>.</p>
+    <p class="nota">Consulta también los <a href="terminos.html">términos de servicio</a>.</p>
+  </section>
+</main>
+
+<footer>ServiHogar HN · Proyecto académico de Ingeniería en Computación · Honduras</footer>
+</body>
+</html>

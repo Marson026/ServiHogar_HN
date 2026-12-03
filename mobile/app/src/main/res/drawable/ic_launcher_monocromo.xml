@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono monocromatico (Android 13+ "iconos tematicos"): solo la silueta, un color. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18"
+        android:scaleX="0.6"
+        android:scaleY="0.6">
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="6"
+            android:strokeLineJoin="round"
+            android:pathData="M32,54 V92 H88 V54" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="8"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M22,58 L60,26 L98,58" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M64,60 L58,73 H64 L60,86 L70,70 H64 L68,60 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M81,28 A11,11 0 1 0 103,28 A11,11 0 1 0 81,28 Z" />
+    </group>
+</vector>

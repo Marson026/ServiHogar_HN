@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    La capa de Aplicacion solo depende del Dominio. BCrypt y JWT se movieron a Infraestructura:
+    aqui solo existen las interfaces IPasswordHasher e ITokenService.
+  -->
+  <ItemGroup>
+    <ProjectReference Include="..\ServiHogar.Domain\ServiHogar.Domain.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

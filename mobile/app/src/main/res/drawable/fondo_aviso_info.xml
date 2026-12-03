@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo de avisos informativos (azul muy claro / azul oscuro en modo noche). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/marca_fondo" />
+    <corners android:radius="14dp" />
+</shape>

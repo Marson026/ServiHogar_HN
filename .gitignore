@@ -1,0 +1,36 @@
+# ---------- Secretos: NUNCA subir ----------
+Credenciales del proyecto.txt
+.env
+*.env
+!.env.example
+**/secretos/
+*firebase*servicio*.json
+google-services.json
+
+# ---------- Copias y herramientas locales ----------
+_respaldo_original/
+.herramientas/
+Informe_Cambios/*.tmp
+
+# ---------- .NET ----------
+**/bin/
+**/obj/
+**/publish/
+*.user
+.vs/
+**/App_Data/*.db
+**/App_Data/*.db-*
+**/App_Data/uploads/
+TestResults/
+
+# ---------- Android ----------
+**/.gradle/
+**/build/
+**/local.properties
+**/.idea/
+*.iml
+*.keystore
+*.jks
+captures/
+.externalNativeBuild/
+.cxx/

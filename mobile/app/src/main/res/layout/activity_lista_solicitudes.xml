@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla principal: la misma para cliente, tecnico y administrador (cambia lo que se muestra). -->
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Encabezado: avatar (abre Mi perfil), saludo y accesos -->
+        <LinearLayout
+            android:id="@+id/barra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/barra"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="14dp">
+
+            <com.example.app_servihogar_hn.vistas.comun.AvatarView
+                android:id="@+id/avUsuario"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:contentDescription="Mi perfil" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvSaludo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:alpha="0.85"
+                    android:text="Hola,"
+                    android:textColor="@color/sobre_barra"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvTitulo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/montserrat_semibold"
+                    android:maxLines="1"
+                    android:textColor="@color/sobre_barra"
+                    android:textSize="20sp" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnAdmin"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Panel de administración"
+                android:src="@drawable/ic_grafico"
+                android:visibility="gone"
+                app:tint="@color/sobre_barra" />
+
+            <ImageButton
+                android:id="@+id/btnCerrarSesion"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Mi perfil y cuenta"
+                android:src="@drawable/ic_usuario"
+                app:tint="@color/sobre_barra" />
+        </LinearLayout>
+
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/swipe"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingBottom="96dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="12dp">
+
+                    <!-- Aviso de verificacion del tecnico -->
+                    <TextView
+                        android:id="@+id/tvAvisoVerificacion"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="16dp"
+                        android:layout_marginBottom="8dp"
+                        android:background="@drawable/fondo_aviso_alerta"
+                        android:drawablePadding="10dp"
+                        android:padding="14dp"
+                        android:textColor="@color/alerta"
+                        android:textSize="14sp"
+                        android:visibility="gone" />
+
+                    <!-- Cliente: categorias -->
+                    <LinearLayout
+                        android:id="@+id/panelCategorias"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="16dp"
+                            android:text="¿Qué necesitas hoy?"
+                            android:textAppearance="@style/SH.Texto.Titulo"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="16dp"
+                            android:text="Elige un servicio · precio de la visita de diagnóstico"
+                            android:textAppearance="@style/SH.Texto.Secundario" />
+
+                        <GridLayout
+                            android:id="@+id/gridCategorias"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="12dp"
+                            android:layout_marginTop="8dp"
+                            android:columnCount="3" />
+                    </LinearLayout>
+
+                    <!-- Tecnico: vistas y radio -->
+                    <LinearLayout
+                        android:id="@+id/panelTecnico"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="16dp"
+                        android:visibility="gone">
+
+                        <com.google.android.material.button.MaterialButtonToggleGroup
+                            android:id="@+id/grupoVista"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            app:selectionRequired="true"
+                            app:singleSelection="true">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnVistaMios"
+                                style="@style/SH.Segmento"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Servicios" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnVistaCercanas"
+                                style="@style/SH.Segmento"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Cercanas" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnVistaOfertas"
+                                style="@style/SH.Segmento"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Ofertas" />
+                        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                        <LinearLayout
+                            android:id="@+id/filaRadio"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:visibility="gone">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:contentDescription="@null"
+                                android:src="@drawable/ic_ubicacion"
+                                app:tint="@color/marca" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_weight="1"
+                                android:text="Buscar en un radio de"
+                                android:textAppearance="@style/SH.Texto.Secundario" />
+
+                            <Spinner
+                                android:id="@+id/spRadio"
+                                android:layout_width="wrap_content"
+                                android:layout_height="48dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Cliente: activos / historial -->
+                    <com.google.android.material.button.MaterialButtonToggleGroup
+                        android:id="@+id/grupoFiltro"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="16dp"
+                        android:layout_marginTop="16dp"
+                        android:visibility="gone"
+                        app:checkedButton="@id/btnActivos"
+                        app:selectionRequired="true"
+                        app:singleSelection="true">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnActivos"
+                            style="@style/SH.Segmento"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Activas" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnHistorial"
+                            style="@style/SH.Segmento"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Historial" />
+                    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                    <!-- "Requieren tu atencion": ofertas por elegir o servicios por calificar -->
+                    <TextView
+                        android:id="@+id/tvAtencion"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="16dp"
+                        android:layout_marginTop="14dp"
+                        android:fontFamily="@font/montserrat_semibold"
+                        android:textColor="@color/accion"
+                        android:textSize="14sp"
+                        android:visibility="gone" />
+
+                    <!-- Estado vacio -->
+                    <LinearLayout
+                        android:id="@+id/tvVacio"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical"
+                        android:padding="32dp"
+                        android:visibility="gone">
+
+                        <FrameLayout
+                            android:layout_width="80dp"
+                            android:layout_height="80dp"
+                            android:background="@drawable/fondo_circulo_info">
+
+                            <ImageView
+                                android:id="@+id/ivVacio"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:contentDescription="@null"
+                                android:src="@drawable/ic_herramienta"
+                                app:tint="@color/marca" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/tvVacioTitulo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:gravity="center"
+                            android:textAppearance="@style/SH.Texto.Subtitulo" />
+
+                        <TextView
+                            android:id="@+id/tvVacioTexto"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:gravity="center"
+                            android:textAppearance="@style/SH.Texto.Secundario" />
+                    </LinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerSolicitudes"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:nestedScrollingEnabled="false" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/btnCrearSolicitud"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="20dp"
+        android:text="Solicitar servicio"
+        android:textAllCaps="false"
+        android:textColor="@color/sobre_accion"
+        android:visibility="gone"
+        app:backgroundTint="@color/accion"
+        app:icon="@drawable/ic_mas"
+        app:iconTint="@color/sobre_accion" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

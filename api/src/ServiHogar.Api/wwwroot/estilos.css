@@ -1,0 +1,100 @@
+/* Estilo comun de las paginas publicas de ServiHogar HN (privacidad, terminos y eliminar cuenta).
+   Mismos colores y tipografias que la app; modo claro y oscuro automatico. Las fuentes van incluidas
+   en /fuentes (licencia SIL OFL 1.1), asi la pagina no depende de servidores externos. */
+
+@font-face { font-family: "Lato"; src: url("fuentes/Lato-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Lato"; src: url("fuentes/Lato-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("fuentes/Montserrat-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+
+:root {
+  --marca: #005691; --marca-clara: #3797DB; --marca-fondo: #E6F1FB; --accion: #F39C12;
+  --fondo: #F5F8FC; --superficie: #FFFFFF; --superficie-alt: #EEF3F9; --borde: #DCE4EE;
+  --texto: #16324F; --texto-sec: #5F6F82; --barra: #005691; --sobre-barra: #FFFFFF;
+  --exito: #1E8E4E; --exito-fondo: #E5F5EC; --error: #D93B2B; --error-fondo: #FDECEA;
+  --alerta: #B9770E; --alerta-fondo: #FEF3E0;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --marca: #7CC0F5; --marca-clara: #5AAEEB; --marca-fondo: #16304A; --accion: #F5A623;
+    --fondo: #0E1621; --superficie: #172231; --superficie-alt: #1F2D40; --borde: #2B3B52;
+    --texto: #E6EDF5; --texto-sec: #9FB0C3; --barra: #132033; --sobre-barra: #E6EDF5;
+    --exito: #4CD38A; --exito-fondo: #12301F; --error: #FF7B6E; --error-fondo: #3A1515;
+    --alerta: #F5B041; --alerta-fondo: #3A2A0A;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Lato", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 16px;
+       line-height: 1.65; color: var(--texto); background: var(--fondo); }
+h1, h2, h3, .marca, button { font-family: "Montserrat", "Lato", system-ui, sans-serif; font-weight: 600; }
+a { color: var(--marca); }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--marca-clara); outline-offset: 2px; }
+
+header.barra { background: var(--barra); color: var(--sobre-barra); padding: 28px 16px 36px; }
+header.barra .contenedor { display: flex; align-items: center; gap: 14px; }
+header.barra img { width: 56px; height: 56px; flex: none; }
+header.barra h1 { margin: 0; font-size: 1.55rem; line-height: 1.25; }
+header.barra p { margin: 4px 0 0; opacity: .85; font-size: .95rem; }
+
+.contenedor { max-width: 860px; margin: 0 auto; }
+main.contenedor { padding: 0 16px 48px; margin-top: -20px; }
+
+.tarjeta { background: var(--superficie); border: 1px solid var(--borde); border-radius: 16px; padding: 20px 22px; margin-bottom: 16px; }
+.tarjeta h2 { color: var(--marca); font-size: 1.15rem; margin: 0 0 10px; display: flex; gap: 10px; align-items: center; }
+.tarjeta h2 .num { display: inline-flex; width: 28px; height: 28px; border-radius: 50%; background: var(--marca-fondo);
+                   color: var(--marca); font-size: .85rem; align-items: center; justify-content: center; flex: none; }
+.tarjeta h3 { font-size: 1rem; margin: 16px 0 6px; }
+.tarjeta p:last-child, .tarjeta ul:last-child { margin-bottom: 0; }
+
+.resumen { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.resumen div { background: var(--superficie); border: 1px solid var(--borde); border-radius: 14px; padding: 14px 16px; }
+.resumen strong { display: block; color: var(--marca); font-family: "Montserrat", sans-serif; font-weight: 600; margin-bottom: 2px; }
+.resumen span { color: var(--texto-sec); font-size: .92rem; }
+
+.indice { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.indice a { display: inline-block; padding: 6px 12px; border-radius: 999px; background: var(--marca-fondo); text-decoration: none; font-size: .9rem; }
+
+.tabla { width: 100%; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 560px; }
+th, td { text-align: left; border-bottom: 1px solid var(--borde); padding: 10px 8px; vertical-align: top; }
+th { color: var(--texto-sec); font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .03em; }
+.chip { display: inline-block; padding: 1px 9px; border-radius: 999px; font-size: .8rem; font-weight: 700; white-space: nowrap; }
+.chip.si { background: var(--alerta-fondo); color: var(--alerta); }
+.chip.no { background: var(--exito-fondo); color: var(--exito); }
+
+.aviso { border-radius: 14px; padding: 14px 16px; margin: 12px 0; }
+.aviso.info { background: var(--marca-fondo); }
+.aviso.ok { background: var(--exito-fondo); color: var(--exito); }
+.aviso.error { background: var(--error-fondo); color: var(--error); }
+
+.nota { color: var(--texto-sec); font-size: .9rem; }
+footer { text-align: center; color: var(--texto-sec); font-size: .88rem; padding: 8px 16px 32px; }
+
+/* Formulario (eliminar cuenta) */
+label { display: block; margin-top: 14px; font-weight: 700; }
+input { width: 100%; padding: 12px; margin-top: 6px; border: 1px solid var(--borde); border-radius: 12px; font-size: 1rem;
+        background: var(--superficie); color: var(--texto); font-family: inherit; }
+button { margin-top: 20px; width: 100%; padding: 14px; border: 0; border-radius: 14px; background: var(--error);
+         color: #fff; font-size: 1rem; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+.mensaje { margin-top: 16px; padding: 12px; border-radius: 12px; display: none; }
+.mensaje.ok { background: var(--exito-fondo); color: var(--exito); display: block; }
+.mensaje.error { background: var(--error-fondo); color: var(--error); display: block; }
+
+@media (max-width: 560px) {
+  header.barra h1 { font-size: 1.3rem; }
+  .tarjeta { padding: 16px; }
+}
+
+/* En telefonos la tabla se convierte en fichas apiladas (sin desplazamiento horizontal). */
+@media (max-width: 640px) {
+  table { min-width: 0; }
+  thead { display: none; }
+  table, tbody, tr, td { display: block; width: 100%; }
+  tr { padding: 12px 0; border-bottom: 1px solid var(--borde); }
+  td { border: 0; padding: 2px 0; }
+  td:first-child { font-size: 1rem; margin-bottom: 2px; }
+  td:last-child { margin-top: 6px; color: var(--texto-sec); font-size: .9rem; }
+}
