@@ -16,6 +16,7 @@ Plataforma para contratar servicios técnicos a domicilio en Honduras (fontaner�
 ## Descargar e instalar la app
 
 - **APK:** [`apk/ServiHogar_HN_v3.0.apk`](apk/ServiHogar_HN_v3.0.apk) (versión 3.0, conectada a `https://proyectosuthic.lat/v2/`).
+- Descargar app en playstore:https://play.google.com/store/apps/details?id=hn.servihogar.app
 - En el teléfono: abrir el archivo → permitir "Instalar apps de origen desconocido" → Instalar.
 - Usuarios de prueba: ver la sección 3 (en el servidor, las contraseñas son las definidas con `Seed__PasswordPruebas` y `Seed__PasswordAdmin`).
 
